@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow — Gestion des tâches</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand"><span class="mark">✓</span><span>taskflow</span></div>
+      <span class="status"><i></i> API connectée</span>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">ESPACE DE TRAVAIL</p>
+      <h1>Fais avancer<br><em>tes projets.</em></h1>
+      <p class="subtitle">Une chose à la fois. Organise tes tâches et garde le cap.</p>
+    </section>
+    <section class="panel">
+      <form id="task-form">
+        <label for="task-title">Ajouter une tâche</label>
+        <div class="entry">
+          <input id="task-title" maxlength="200" placeholder="Ex. Comprendre Docker Compose…" required>
+          <button type="submit">Ajouter <span>＋</span></button>
+        </div>
+      </form>
+      <div class="list-heading">
+        <h2>Mes tâches</h2>
+        <span id="task-count" class="count">0 tâche</span>
+      </div>
+      <ul id="tasks" aria-live="polite"></ul>
+      <p id="empty" class="empty">Tout est calme ici. Ajoute ta première tâche.</p>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+    <footer><span>TaskFlow API · Projet d'apprentissage DevOps</span><a href="/docs" target="_blank">Documentation API ↗</a></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
